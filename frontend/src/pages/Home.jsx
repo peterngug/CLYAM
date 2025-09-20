@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Link } from 'react-router-dom';
+import Navbar from '../components/Navbar';
 
 function Home() {
   const [sermons, setSermons] = useState([]);  // Ensure initial state is an array
@@ -23,18 +24,19 @@ function Home() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-red-900 via-red-800 to-red-950 text-white">
+  <div className="min-h-screen w-full bg-gradient-to-br from-red-900 via-red-800 to-red-950 text-white">
+      <Navbar />
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+  <section className="relative w-full h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-black bg-opacity-40"></div>
         <img 
           src="https://cdn.pixabay.com/photo/2016/11/29/05/03/pray-1866373_1280.jpg" 
-          alt="Hands in prayer at sunrise, symbolizing reignited faith" 
+          alt="setting a generation on fire for Christ"
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+  <div className="relative z-10 text-center w-full">
           <h1 className="text-6xl md:text-7xl font-bold mb-6 drop-shadow-lg">
-            Reignite Your Zeal for God
+            Christ Loves you also ministry
           </h1>
           <p className="text-xl md:text-2xl mb-8 leading-relaxed">
             Join Zeal Ministry in a journey of spiritual renewal, powerful sermons, and community fellowship. Let the fire of faith burn brightly in your heart.
@@ -58,7 +60,7 @@ function Home() {
 
       {/* Mission Section */}
       <section className="py-16 bg-white bg-opacity-10 backdrop-blur-sm">
-        <div className="container mx-auto px-4 text-center">
+        <div className="w-full text-center">
           <h2 className="text-4xl font-bold mb-6 text-red-300">Our Mission</h2>
           <p className="text-lg max-w-3xl mx-auto mb-8 leading-relaxed">
             At Zeal Ministry, we are passionate about reigniting love and zeal for God in the lives of believers across Kenya and beyond. Through biblically grounded teachings, vibrant worship events, and compassionate outreach, we empower individuals to live out their faith boldly. Drawing from Romans 12:11 – "Never be lacking in zeal, but keep your spiritual fervor, serving the Lord" – we invite you to join our community of transformed lives.
@@ -71,7 +73,7 @@ function Home() {
 
       {/* Featured Sermons Section */}
       <section className="py-16">
-        <div className="container mx-auto px-4">
+        <div className="w-full">
           <h2 className="text-4xl font-bold text-center mb-12 text-red-200">Featured Sermons</h2>
           {loading ? (
             <p className="text-center text-xl">Loading sermons...</p>
@@ -112,7 +114,7 @@ function Home() {
 
       {/* Call to Action Section */}
       <section className="py-16 bg-red-800">
-        <div className="container mx-auto px-4 text-center">
+        <div className="w-full text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Ignite Your Faith?</h2>
           <p className="text-xl mb-8">Join us for upcoming events or support our mission today.</p>
           <div className="space-x-4">
